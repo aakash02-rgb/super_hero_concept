@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>History of the Super Hero</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 30px;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    gap: 50px;            
+    padding: 40px 20px;
+}
+
+.card {
+    display: flex;
+    background: white;
+    color: black;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 1000px;    
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        /* LEFT SIDE */
+        .card-left {
+            width: 30%;
+            background: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card-left img {
+            width: 80%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 200px;
+        }
+
+        .card-left h3 {
+            margin: 15px 0 5px;
+        }
+
+        .card-left p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* RIGHT SIDE */
+        .card-right {
+            width: 70%;
+            padding: 30px;
+        }
+
+        .card-right h2 {
+            margin-top: 0;
+            border-bottom: 3px solid #243b55;
+            display: inline-block;
+            padding-bottom: 5px;
+            color: #243b55;
+        }
+
+        .card-right p {
+            margin-top: 20px;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .sam{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);  /* 1 row la 3 */
+            gap: 12px;
+            margin-top: 40px;
+            padding: 20px;
+        }
+
+        .sam span{
+            background: rgb(238, 241, 255);
+            border-radius: 22px;
+            padding: 10px 18px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+
+        /* Responsive */
+        @media(max-width:768px){
+            .card{
+                flex-direction: column;
+            }
+            .card-left,
+            .card-right{
+                width: 100%;
+            }
+        }
+        .ak{
+            letter-spacing: 2px;
+            text-align: center;
+            background-color: white;
+            padding:1px;
+            text-shadow: #141e30;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+
+<h1>HISTORY OF THE SUPER HEROS</h1>
+
+<div class="card-container">
+
+    <!-- Ambedkar -->
+    <div class="card">
+        <div class="card-left">
+            <img src="images/ambedkar.jpeg" alt="B. R. Ambedkar">
+            <h3>B. R. Ambedkar</h3>
+            <p>1891 - 1956</p>
+        </div>
+        <div class="card-right">
+            <h2>Social Reformer & Constitution Architect</h2>
+            <p>
+                Dr. B. R. Ambedkar was the chief architect of the Indian Constitution.
+                He dedicated his life to fighting social discrimination and promoting equality.
+                His vision for justice and education transformed modern India.
+                He was awarded the Bharat Ratna in 1990 for his great contributions to the nation. Dr. B.R. Ambedkar passed away on 6 December 1956, but he remains an enduring symbol of equality, social justice, and human rights in India.
+            </p>
+            <div>
+                <h2>B. R. Ambedkar books</h2>
+            </div>
+            <div class="sam">
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">Annihilation of Caste</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">The Problem of the Rupee</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">Buddha and His Dhamma</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">The Problem of the Rupee</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">Buddha and His Dhamma</span>
+            </div>
+            </div>
+        </div>
+   
+
+    <!-- Subhas Chandra Bose -->
+    <div class="card">
+        <div class="card-left">
+            <img src="images/Subhas_Chandra_Bose_NRB.jpg" alt="Subhas Chandra Bose">
+            <h3>Subhas Chandra Bose</h3>
+            <p>1897 - 1945</p>
+        </div>
+        <div class="card-right">
+            <h2>Freedom Fighter & INA Leader</h2>
+            <p>
+                Subhas Chandra Bose was one of India's most fearless freedom fighters.
+                He formed the Indian National Army to fight British rule.
+                His patriotic spirit continues to inspire millions.
+                He became a leader in the Indian National Congress and later formed the Indian National Army (INA) to fight against British rule during World War II.
+                His powerful slogan, “Give me blood, and I will give you freedom,” inspired millions of Indians. Though he reportedly died in 1945, he is remembered as a symbol of bravery, patriotism, and sacrifice.
+            </p>
+            <div>
+                <h2>Subhas Chandra Bose books</h2>
+            </div>
+            <div class="sam">
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">Mahanayak</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">An Indian Pilgrim</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">Brothers Against the Raj</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">Netaji</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">The Springing Tiger</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ratan Tata -->
+    <div class="card">
+        <div class="card-left">
+            <img src="images/ratan.jpeg" alt="Ratan Tata">
+            <h3>Ratan Tata</h3>
+            <p>1937 - 2025</p>
+        </div>
+        <div class="card-right">
+            <h2>Industrialist & Philanthropist</h2>
+            
+            <p>
+                Ratan Tata is one of India's most respected business leaders.
+                As Chairman of Tata Group, he expanded the company globally.
+                His leadership and humility make him an inspiration.
+                Through Tata Trusts, he supported education, healthcare, rural development
+                 and disaster relief across India.
+                 He donated large amounts of his wealth to improve
+                 the lives of poor and needy people and also supported animal welfare.
+                 His kindness and generosity made him not just a business leader, but also a true humanitarian.
+            </p>
+            <div>
+                <h2>Ratan Tata biographys</h2>
+            </div>
+            <div class="sam">
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">A Life of ratan tata</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">How a Family Built a Business and a Nation</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">A Success Story</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">The Ratan Tata Way</span>
+                <span style="background: rgb(200, 241, 255); border-radius: 22px; padding: 10px 18px;">The Wit & Wisdom of Ratan Tata</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+<div class="ak">
+    <footer>
+        <h4>@2026 developed by aakash </h4>
+    </footer>
+</div>
+
+</body>
+</html>
